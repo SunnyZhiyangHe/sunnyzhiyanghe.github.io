@@ -11,9 +11,9 @@ redirect_from:
 Hi! This is Sunny He (贺之阳), I am a graduate student at MIT advised by Professor [Peter Shor](https://math.mit.edu/~shor/) and [Anand Natarajan](https://www.mit.edu/~anandn/). My research is in quantum computation, with a focus in quantum error correction. I believe quantum computational power is a fundamental new resource bestowed to us by nature, and quantum error correction is the procedure that refines this raw resource for use in applications. I hope my work contributes to the constructions and later improvements of fault-tolerant, powerful quantum computers in not-too-many decades.
 
 Prior to grad school I was an undergrad at CMU. I worked in graph algorithms with Professor [Anupam Gupta](https://cs.nyu.edu/~anupamg/) and [Jason Li](https://q3r.github.io/), and combinatorics with Professor [Boris Bukh](https://www.borisbukh.org/) and [Michael Tait](https://sites.google.com/view/michaeltait).
-Here is my [CV](/files/ZhiyangHe_CV.pdf) (updated Oct 16, 2026). 
+Here is my [CV](/files/ZhiyangHe_CV.pdf) (updated Nov 27, 2026). 
 
-In light of the developments in AI mathematics, similar to many others, I have been reflecting on the human roles and objectives in the coming world. I collected some of those thoughts into an essay: [The Human Objective](files/Essays/The-Human-Objective.pdf). Any thoughts and comments would be greatly appreciated, please email me. Happy to discuss. 
+In light of the developments in AI mathematics, similar to many others, I have been reflecting on the human roles and objectives in the coming world. I collected some of those thoughts into two essays: [Mathematics and Science, Post AI](files/Essays/Mathematics and Science, Post AI.pdf) and [The Human Objective](files/Essays/The-Human-Objective.pdf). Any thoughts and comments would be greatly appreciated, please email me. Happy to discuss. 
 
 ## Research Highlights
 
@@ -66,7 +66,7 @@ If you want to learn about QLDPC codes and the modern quantum architectures base
 </details>
   
 ## Updates {#updates}
-- I will talk about [Modern Surgery Techniques](files/Talks/Modern_Surgery_Techniques.pdf) at [Harry Zhou's QEC course](https://zphy.github.io/teaching.html) at MIT.
+- I talked about [Modern Surgery Techniques](files/Talks/Modern_Surgery_Techniques.pdf) at [Harry Zhou's QEC course](https://zphy.github.io/teaching.html) at MIT.
 - I co-organized a workshop at FOCS 2026 (in NYC) on [TCS Problems in Quantum Architecture & Compilation](https://sidjain.me/workshop/), with Robert Huang, Siddhartha Jain, Robin Kothari, and Esha Swaroop. Thanks to our great speakers: Harry Zhou, Qian Xu, and Ted Yoder!
 <!-- - I will be joining the [Fault-Tolerant Logical Processing Workshop](https://sites.google.com/view/2026-yitp-logical-processing/home) at YITP in October, 2026. -->
 - I gave [a tutorial on surgery and surgery-based architectures](/files/Talks/Surgery_Tutorial_Benasque2026.pdf) at [FTQT 2026](https://benasque.org/2026ftqt/) in Benasque and at MIT. Here are the [slides](/files/Talks/Surgery_Tutorial_Benasque2026.pdf). Benasque is beautiful as always, and the workshop is amazingly organized. Also, we saw the [total solar eclipse in Spain](/travel#Solar-Eclipse). 
@@ -113,7 +113,7 @@ Symbols: ($$*$$) mark alphabetical ordering of authors, $$\dagger$$ denotes join
 
 1. __The Human Objective__, Sep 2026. [[PDF]](files/Essays/The-Human-Objective.pdf) 
 
-<!-- 1. __Mathematics and Science, Post AI__, Nov 2026. [[PDF]](files/Essays/The-Human-Objective.pdf)  -->
+1. __Mathematics and Science, Post AI__, Nov 2026. [[PDF]](files/Essays/Mathematics and Science, Post AI.pdf) 
 
 ### Talks
 1. __Modern Surgery Techniques__, 2026  

@@ -1,9 +1,13 @@
 {% include base_path %}
 
-{% comment %}<!-- excerpt trimmed to the first source line of the post -->{% endcomment %}
+{% comment %}<!-- Use the post's `summary:` front matter if set; otherwise fall back to the first source line of the post -->{% endcomment %}
 {% capture newline %}
 {% endcapture %}
-{% assign post_excerpt = post.excerpt | strip | split: newline | first %}
+{% if post.summary %}
+  {% assign post_excerpt = post.summary | strip %}
+{% else %}
+  {% assign post_excerpt = post.excerpt | strip | split: newline | first %}
+{% endif %}
 
 {% if post.header.teaser %}
   {% capture teaser %}{{ post.header.teaser }}{% endcapture %}
