@@ -4,7 +4,7 @@ title: "Mathematics and Science, Post AI"
 date: 2026-11-27
 author_profile: false
 permalink: /blog/math-and-science-post-ai/
-summary: "We have created, or will create, something stronger than humans in the study of mathematics. It is time for us to build a new philosophy of intellectuality, purpose, and productive work."
+summary: "We have created, or will create, something stronger than humans in the study of mathematics. It is therefore time for us to build a new philosophy of intellectuality, purpose, and productive work."
 ---
 
 <!-- # Mathematics and Science, Post AI -->
@@ -163,8 +163,7 @@ Machines have, for the first time, demonstrated that they can solve problems on 
 On the peaks of the landscape of mathematics, there now stand humans and machines alike. 
 We are no longer alone. 
 
-[^Deep-blue-quote]: This is quoted from Tristan Buckmaster's [statement](https://cims.nyu.edu/~tristanb/statement.pdf) on how he and Levent Alpöge solved a problem closely related to Navier–Stokes shortly before the OpenAI announcement. Due to the fact that they used ChatGPT extensively in their research process, there is now debate on whether the OpenAI solution to the Navier–Stokes problem is original, or heavily influenced by Buckmaster and Alpöge's unfinished work.
-In the Deep Blue vs. Kasparov reference, however, Buckmaster is referring to the fact that the work that he and Alpöge had done would normally have taken years of human work, but was done in a matter of weeks.
+[^Deep-blue-quote]: This is quoted from Tristan Buckmaster's [statement](https://cims.nyu.edu/~tristanb/statement.pdf) on how he and Levent Alpöge solved a problem closely related to Navier–Stokes shortly before the OpenAI announcement. Due to the fact that they used ChatGPT extensively in their research process, there is now debate on whether the OpenAI solution to the Navier–Stokes problem is original, or heavily influenced by Buckmaster and Alpöge's unfinished work. In the Deep Blue vs. Kasparov reference, however, Buckmaster is referring to the fact that the work that he and Alpöge had done would normally have taken years of human work, but was done in a matter of weeks.
 
 This is, however, just the beginning. If the machine's capability peaks here and never improves further, I believe most of us would not be as wary of the future.
 The reality is that these models will continue to improve, and to build a resilient future we must understand (or try to predict) the capabilities that these models can potentially reach. 
