@@ -111,9 +111,9 @@ Symbols: ($$*$$) mark alphabetical ordering of authors, $$\dagger$$ denotes join
 
 ### Essays on Humanity and AI
 
-1. __The Human Objective__, Sep 2026. [[PDF]](files/Essays/The-Human-Objective.pdf) 
-
 1. __Mathematics and Science, Post AI__, Nov 2026. [[PDF]](files/Essays/Mathematics and Science, Post AI.pdf) 
+
+1. __The Human Objective__, Sep 2026. [[PDF]](files/Essays/The-Human-Objective.pdf) 
 
 ### Talks
 1. __Modern Surgery Techniques__, 2026  
