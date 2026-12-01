@@ -137,7 +137,7 @@ Talk at MIT. [[arxiv]](https://arxiv.org/abs/2610.06749)
 
 1. __Low-Overhead Quantum Error Correction with Boundary-Connected Planar__ <span class="nowrap">__Modules__, 2026</span>    
 Oscar Higgott$$^\dagger$$, Hasan Sayginel$$^\dagger$$, Francisco J.H. Heras, <span class="me">Z. He</span>, Tomas Jochym-O'Connor, Andrew W. Senior, Lei M. Zhang, Thomas Edlich, James S. Spencer, Matt McEwen, Craig Gidney, Johannes Bausch, Pushmeet Kohli, Hartmut Neven.  
-<span class="venue">QEC 2026.</span>   
+<span class="venue">QIP 2027, QEC 2026.</span>   
 Talks at [FTQT 2026](https://benasque.org/2026ftqt/), Google.  
 [[arxiv]](https://arxiv.org/abs/2610.03682), [[Oscar's Talk at QEC]](https://youtu.be/T8CvUVT1Wuk?si=VHba-k8vDGTB5Csz)
 
@@ -156,7 +156,7 @@ Andrew C. Yuan, Alexander Cowtan, <span class="me">Z. He</span>, Ting-Chun Lin, 
 
 1. __Constant-Time Surgery on 2D Hypergraph Product Codes with Near-Constant Space Overhead__, 2026  
 Kathleen Chang$$^\dagger$$, <span class="me">Z. He</span>$$^\dagger$$, Theodore J. Yoder, Guanyu Zhu, Tomas Jochym-O'Connor.  
-<span class="venue">QEC 2026.</span>  
+<span class="venue">QIP 2027, QEC 2026.</span>  
 Talks at Yale, UMD, [Inria](https://team.inria.fr/qasar/), Stony Brooks, [FTQT 2026](https://benasque.org/2026ftqt/), and March Meetings.  
 [[arxiv]](https://arxiv.org/abs/2603.02157), [[Slides]](/files/Talks/constant-time-surgery.pdf), [[Katie's Talk at Inria]](https://mybox.inria.fr/d/1bdad1a71d834f9a8f8a/), [[Katie's Talk at QEC]](https://youtu.be/a6kcCyTYvok?si=hcYNlYDyyXMToR-a)
 
@@ -168,7 +168,7 @@ Shifan Xu, Kun Liu, Patrick J. Rall, <span class="me">Z. He</span>, Yongshan Din
 
 1. __Fast and fault-tolerant logical measurements: Auxiliary hypergraphs and transversal surgery__, 2025  
 Alexander Cowtan, <span class="me">Z. He</span>, Dominic J. Williamson, Theodore J. Yoder.    
-<span class="venue">QEC 2026.</span>  
+<span class="venue">QIP 2027, QEC 2026.</span>  
 [[arxiv]](https://arxiv.org/abs/2510.14895), [[Slides]](/files/Talks/constant-time-surgery.pdf), [[Alex's Talk at Coogee]](https://www.youtube.com/watch?v=LxzwhhbG71M), [[Katie's Talk at QEC]](https://youtu.be/a6kcCyTYvok?si=hcYNlYDyyXMToR-a)
 
 
