@@ -4,6 +4,8 @@ title: "The Human Objective"
 date: 2026-09-23
 author_profile: false
 permalink: /blog/the-human-objective/
+entry_index: true
+entry_index_level: 3
 ---
 
 In light of recent developments in AI, let us conduct a thought experiment on how our human world and human roles will transform. 

@@ -2,6 +2,7 @@
 permalink: /travel
 title: "Travel"
 author_profile: false
+entry_index: true
 ---
 
 <!-- This page is under construction, check back later! -->
@@ -41,6 +42,25 @@ Moment of totality. We watched the eclipse from an open park, thanks to the sugg
 ![Zaragoza](images/SolarEclipse2026/Zaragoza.jpeg)
 =========================
 A [famous Cathedral](https://en.wikipedia.org/wiki/Cathedral-Basilica_of_Our_Lady_of_the_Pillar) in Zaragoza. Many local residents and tourists watched the eclipse on the bridge. Thanks to the organizers of FTQT for bringing us here!
+
+## Edinburgh, Scotland {#Edinburgh}
+
+<!-- <details markdown="1">
+  <summary>Photos</summary>
+
+  <div markdown="1"> -->
+
+![Scotland-Stag](/images/Scotland/Scotland-Stag.jpeg)  
+=========================
+[The Monarch of the Glen](https://en.wikipedia.org/wiki/The_Monarch_of_the_Glen_(painting)), in Scottish National Gallery.
+
+![Edinburgh-Chapel](/images/Scotland/Edinburgh-castle-2.jpeg)
+=========================
+[St Margaret's Chapel](https://en.wikipedia.org/wiki/St_Margaret%27s_Chapel,_Edinburgh) in Edinburgh Castle. Constructed in 12th century, it is the oldest surviving building in Edinburgh. The inside is small, dim, clean and quiet. 
+
+  <!-- </div>
+</details> -->
+
 
 ## Spring around Yale, New Haven {#Yale}
 
@@ -104,9 +124,32 @@ Jordan Pond at Acadia. The true color of Fall eludes capture.
 
 ## Winter in Yosemite Valley, California {#Yosemite}
 
+<details markdown="1">
+  <summary>Photos</summary>
+
+  <div markdown="1">
+
 ![Yosemite_1](/images/Yosemite/Yosemite1.jpeg)
 
 ![Yosemite_2](/images/Yosemite/Yosemite2.jpeg)
+
+  </div>
+</details>
+
+## Lake Tahoe after snow {#Tahoe}
+<!-- <details markdown="1">
+  <summary>Photos</summary>
+
+  <div markdown="1"> -->
+
+![Tahoe_1](/images/Lake-Tahoe/Lake-Tahoe-1.jpeg)  
+
+![Tahoe_2](/images/Lake-Tahoe/Lake-Tahoe-2.jpeg) 
+<!-- =========================
+Weather is crucial for visiting Lake Tahoe (in winter). We took these photos  -->
+
+  <!-- </div>
+</details> -->
 
 ## Riga, Latvia {#Latvia}
 <details markdown="1">

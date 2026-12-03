@@ -1,7 +1,25 @@
 {% include base_path %}
 
-{% if page.author_profile or layout.author_profile or page.sidebar %}
+{% if page.author_profile or layout.author_profile or page.sidebar or page.entry_index %}
   <div class="sidebar sticky">
+  {% if page.entry_index %}
+    {% comment %} Heading level to index: 2 (##) by default; set entry_index_level: 3 for ### {% endcomment %}
+    {% assign idx_level = page.entry_index_level | default: 2 %}
+    {% assign idx_open = '<h' | append: idx_level | append: ' id="' %}
+    {% assign idx_close = '</h' | append: idx_level | append: '>' %}
+    {% assign idx_chunks = content | split: idx_open %}
+    <nav class="entry-index" aria-label="Contents">
+      <p class="entry-index__label">Contents</p>
+      <ul>
+      {% for chunk in idx_chunks offset: 1 %}
+        {% assign idx_id = chunk | split: '"' | first %}
+        {% assign idx_title = chunk | split: idx_close | first | split: '>' | shift | join: '>' | strip_html | strip %}
+        <li><a href="#{{ idx_id }}">{{ idx_title }}</a></li>
+      {% endfor %}
+      </ul>
+    </nav>
+    <script src="{{ base_path }}/assets/js/entry-index.js" defer></script>
+  {% endif %}
   {% if page.author_profile or layout.author_profile %}{% include author-profile.html %}{% endif %}
   {% if page.sidebar %}
     {% for s in page.sidebar %}

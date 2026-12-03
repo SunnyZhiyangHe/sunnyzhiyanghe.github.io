@@ -4,6 +4,8 @@ title: "Mathematics and Science, Post AI"
 date: 2026-11-27
 author_profile: false
 permalink: /blog/math-and-science-post-ai/
+entry_index: true
+entry_index_level: 3
 summary: "We have created, or will create, something stronger than humans in the study of mathematics. It is therefore time for us to build a new philosophy of intellectuality, purpose, and productive work."
 ---
 
