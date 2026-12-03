@@ -56,7 +56,7 @@ A [famous Cathedral](https://en.wikipedia.org/wiki/Cathedral-Basilica_of_Our_Lad
 
 ![Edinburgh-Chapel](/images/Scotland/Edinburgh-castle-2.jpeg)
 =========================
-[St Margaret's Chapel](https://en.wikipedia.org/wiki/St_Margaret%27s_Chapel,_Edinburgh) in Edinburgh Castle. Constructed in 12th century, it is the oldest surviving building in Edinburgh. The inside is small, dim, clean and quiet. 
+[St Margaret's Chapel](https://en.wikipedia.org/wiki/St_Margaret%27s_Chapel,_Edinburgh) in Edinburgh Castle. Constructed in 12th century, it is the oldest surviving building in Edinburgh. The interior is small, dim, clean and quiet. 
 
   <!-- </div>
 </details> -->
