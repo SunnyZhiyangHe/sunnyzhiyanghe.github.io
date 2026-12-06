@@ -11,15 +11,17 @@ redirect_from:
 Hi! This is Sunny He (贺之阳), I am a graduate student at MIT advised by Professor [Peter Shor](https://math.mit.edu/~shor/) and [Anand Natarajan](https://www.mit.edu/~anandn/). My research is in quantum computation, with a focus in quantum error correction. I believe quantum computational power is a fundamental new resource bestowed to us by nature, and quantum error correction is the procedure that refines this raw resource for use in applications. I hope my work contributes to the constructions and later improvements of fault-tolerant, powerful quantum computers in not-too-many decades.
 
 Prior to grad school I was an undergrad at CMU. I worked in graph algorithms with Professor [Anupam Gupta](https://cs.nyu.edu/~anupamg/) and [Jason Li](https://q3r.github.io/), and combinatorics with Professor [Boris Bukh](https://www.borisbukh.org/) and [Michael Tait](https://sites.google.com/view/michaeltait).
-Here is my [CV](/files/ZhiyangHe_CV.pdf) (updated Nov 27, 2026). 
+Here is my [CV](/files/ZhiyangHe_CV.pdf) (updated Dec 6, 2026). 
 
 In light of the developments in AI mathematics, similar to many others, I have been reflecting on the human roles and objectives in the coming world. I collected some of those thoughts into two essays: [Mathematics and Science, Post AI](files/Essays/Mathematics and Science, Post AI.pdf) and [The Human Objective](files/Essays/The-Human-Objective.pdf). Any thoughts and comments would be greatly appreciated, please email me. Happy to discuss. 
 
 ## Research Highlights
 
-- If you are looking for resources to learn about code surgery, I have some slides:   
-[A Tutorial on Surgery and Surgery-based Architectures](/files/Talks/Surgery_Tutorial_Benasque2026.pdf).  
-If you want to learn about QLDPC codes and the modern quantum architectures based on them, I have some overview slides:  
+- If you are looking for resources to learn about code surgery, I have some slides:  
+1. [Fault-tolerant Computation with QLDPC Code Surgery](files/Talks/FTQC_with_Surgery.pdf) (high-level)     
+1. [A Tutorial on Surgery and Surgery-based Architectures](/files/Talks/Surgery_Tutorial_Benasque2026.pdf) (technical)  
+
+- If you want to learn about QLDPC codes and the modern quantum architectures based on them, I have some overview slides:  
 [Building a Quantum Computer with QLDPC Codes](/files/Talks/Building_a_Quantum_Computer_with_QLDPC_codes.pdf). [[Recording]](https://simons.berkeley.edu/talks/sunny-zhiyang-he-mit-2026-07-23)
 
 - **Extractor architectures**: A blueprint for large-scale fault-tolerant QLDPC computers. This work received the Charles W. and Jennifer C. Johnson Prize from MIT Math in 2026, awarded to one paper in applied math each year. <!-- It was published in [Nature Physics](). --> [[Slides]](files/Talks/Extractors.pdf), [[Talk at QEC]](https://yale.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=06110e48-4bec-49c6-b499-b33000fe5424&start=3600.066)  
@@ -27,18 +29,17 @@ If you want to learn about QLDPC codes and the modern quantum architectures base
 
   <img src="/images/Extractor_Architecture.png" alt="Extractor Architecture" width="400">  
 
-- Google is thinking about QLDPC codes and extractors.  
-[Low-Overhead Quantum Error Correction with Boundary-Connected Planar Modules](https://arxiv.org/abs/2610.03682)
-
 - Magic state distillation works! Our paper was published in [Nature](https://www.nature.com/articles/s41586-025-09367-3).  
 [Experimental Demonstration of Logical Magic State Distillation](https://arxiv.org/abs/2412.15165)  
 
   <img src="/images/MSD_main.png" alt="Logical magic state distillation with color code" width="600">
 
 <details markdown="1">
-  <summary>Past Highlights</summary>
+  <summary>More Highlights</summary>
 
   <!-- <div markdown="1"> -->
+  - Google is thinking about QLDPC codes and extractors.  
+  [Low-Overhead Quantum Error Correction with Boundary-Connected Planar Modules](https://arxiv.org/abs/2610.03682)
   - Rate 1/2 code, now equipped with fast, parallel, low-space-overhead and symmetrically-addressable surgery gadgets.  
   [Efficient Logic with Ultra-High-Rate Quantum Codes](https://arxiv.org/abs/2610.06749)
   - Extractors: smaller than the code, enable full logical processing, same error rate as memory, compatible with fixed connectivity.   
@@ -116,17 +117,25 @@ Symbols: ($$*$$) mark alphabetical ordering of authors, $$\dagger$$ denotes join
 1. __The Human Objective__, Sep 2026. [[PDF]](files/Essays/The-Human-Objective.pdf) 
 
 ### Talks
-1. __Modern Surgery Techniques__, 2026  
-Guest lecture at [MIT's QEC Course](https://zphy.github.io/teaching.html). *Overlap with the tutorial below, with more technical focus on extractors, parallel surgery and fast surgery.* [[Slides]](files/Talks/Modern_Surgery_Techniques.pdf)
+<!-- 1. __Modern Surgery Techniques__, 2026  
+*Overlap with the tutorial below, with more technical focus on extractors, parallel surgery and fast surgery.*   -->
+
+1. __Fault-tolerant Computation with QLDPC Code Surgery__, 2026  
+*High-level overview of surgery methods that implement sequential and complex logic v.s. parallel and structured logic.*  
+Presented at Harvard. [[Slides]](files/Talks/FTQC_with_Surgery.pdf)
 
 1. __A Tutorial on Surgery and Surgery-based Architectures__, 2026  
-Presented at [FTQT 2026](https://benasque.org/2026ftqt/), [FTLP 2026](https://sites.google.com/view/2026-yitp-logical-processing/home), Google QAI, Microsoft and MIT. [[Slides]](/files/Talks/Surgery_Tutorial_Benasque2026.pdf) 
+*A technical introduction to modern code surgery methods, with discussions on architectural design. V2 has more details on extractors, parallel surgery and fast surgery.*  
+Presented at [FTQT 2026](https://benasque.org/2026ftqt/), [FTLP 2026](https://sites.google.com/view/2026-yitp-logical-processing/home), Google QAI, Microsoft and MIT. [[Slides v1]](/files/Talks/Surgery_Tutorial_Benasque2026.pdf)  
+Guest lecture at [MIT's QEC Course](https://zphy.github.io/teaching.html). [[Slides v2]](files/Talks/Modern_Surgery_Techniques.pdf)
 
 1. __Building a Quantum Computer with QLDPC Codes__, 2026  
+*High-level overview of recent architectural designs and resource estimations.*  
 Presented at MIT, Simons Institute and [FOCS workshop on quantum architectures](https://sidjain.me/workshop/).  
 [[Slides]](/files/Talks/Building_a_Quantum_Computer_with_QLDPC_codes.pdf), [[Recording]](https://simons.berkeley.edu/talks/sunny-zhiyang-he-mit-2026-07-23) 
 
 1. __Challenges in Scalable Quantum Error Correction__, 2025  
+*Motivates and discusses several theory problems in QEC, including lower bounds, addressable logic, and efficient sampling of QLDPC codes.*  
 Presented at the Mathematics of Computation Workshop hosted by IBM. [[Slides]](files/Talks/Challenges_in_Scalable_QEC.pdf) 
 
 ### Fault-Tolerant Quantum Operations and Architectures

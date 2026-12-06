@@ -35,6 +35,11 @@ Ancient gymnasium at Delphi, next to the Oracle. Olympian athletes of ancient Gr
 
 ## Solar Eclipse in Zaragoza, Spain {#Solar-Eclipse}
 
+<details markdown="1">
+  <summary>Photos</summary>
+
+  <div markdown="1">
+
 ![Eclipse](images/SolarEclipse2026/Solar-eclipse.jpeg)
 =========================
 Moment of totality. We watched the eclipse from an open park, thanks to the suggestion by [Louis G](https://lgolowich.github.io/) and his ChatGPT instance.
@@ -42,6 +47,11 @@ Moment of totality. We watched the eclipse from an open park, thanks to the sugg
 ![Zaragoza](images/SolarEclipse2026/Zaragoza.jpeg)
 =========================
 A [famous Cathedral](https://en.wikipedia.org/wiki/Cathedral-Basilica_of_Our_Lady_of_the_Pillar) in Zaragoza. Many local residents and tourists watched the eclipse on the bridge. Thanks to the organizers of FTQT for bringing us here!
+
+
+  </div>
+</details>
+
 
 ## Edinburgh, Scotland {#Edinburgh}
 
@@ -136,7 +146,7 @@ Jordan Pond at Acadia. The true color of Fall eludes capture.
   </div>
 </details>
 
-## Lake Tahoe after snow {#Tahoe}
+## Lake Tahoe after snow, California {#Tahoe}
 <!-- <details markdown="1">
   <summary>Photos</summary>
 
