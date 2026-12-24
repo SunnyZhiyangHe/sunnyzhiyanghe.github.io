@@ -111,7 +111,7 @@ In light of the developments in AI mathematics, similar to many others, I have b
 
 <blockquote class="epigraph">
   <p>The last thing one settles in writing a book is what one should put in first.</p>
-  <cite>Pascal, <em>Pensées</em></cite>
+  <cite>Blaise Pascal, <em>Pensées</em></cite>
 </blockquote>
 
 <!-- ### Essays on Humanity, AI, and more -->
