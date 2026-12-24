@@ -54,6 +54,37 @@ label, .more-authors {
   text-decoration-color: #c9ccce;
 }
 
+/* Epigraph: a short quote opening a section (e.g. "Writings and Talks").
+   Scoped to .epigraph so ordinary blockquotes in posts keep the theme style.
+   Serif italic quote, no side bar, and a small grey attribution line; the
+   em dash before the attribution comes from the theme's blockquote cite rule. */
+.page__content blockquote.epigraph {
+  margin: 1.25em 0 2em;
+  padding: 0.1em 0 0.1em 1.1em;
+  border-left: 0; // override the theme's blockquote bar
+  font-family: $serif;
+  font-size: 1.05em;
+  color: $dark-gray;
+
+  p {
+    margin: 0 0 0.35em;
+    line-height: 1.5;
+  }
+
+  cite {
+    display: block;
+    font-family: $sans-serif;
+    font-size: $type-size-6;
+    font-style: normal;
+    letter-spacing: 0.02em;
+    color: $gray;
+
+    em {
+      font-style: italic;
+    }
+  }
+}
+
 /* Entry index: "Contents" list of section titles in the left sidebar.
    Enabled per page with `entry_index: true` (and `entry_index_level: 3`
    for ### headings). A thin rule runs down the left; the section being

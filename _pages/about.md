@@ -107,8 +107,12 @@ In light of the developments in AI mathematics, similar to many others, I have b
 - In Fall 2022, I was a TA for [Peter Shor's course on Quantum Computation](https://math.mit.edu/~shor/435-LN/).
 - AT MIT, I taught recitations for Linear Algebra. At Carnegie Mellon, I taught recitations for Discrete Math, Concepts of Mathematics, and Calculus II. 
 
-## Writings and Talks {#writings_and_talks}
-Symbols: ($$*$$) mark alphabetical ordering of authors, $$\dagger$$ denotes joint first authors.
+## Writings and Talks {#writings_and_talks}  
+
+<blockquote class="epigraph">
+  <p>The last thing one settles in writing a book is what one should put in first.</p>
+  <cite>Pascal, <em>Pensées</em>, fragment 19</cite>
+</blockquote>
 
 <!-- ### Essays on Humanity, AI, and more -->
 
@@ -139,6 +143,8 @@ Presented at MIT, Simons Institute and [FOCS workshop on quantum architectures](
 1. __Challenges in Scalable Quantum Error Correction__, 2025  
 *Motivates and discusses several theory problems in QEC, including lower bounds, addressable logic, and efficient sampling of QLDPC codes.*  
 Presented at the Mathematics of Computation Workshop hosted by IBM. [[Slides]](files/Talks/Challenges_in_Scalable_QEC.pdf) 
+
+Symbols: ($$*$$) mark alphabetical ordering of authors, $$\dagger$$ denotes joint first authors.
 
 ### Fault-Tolerant Quantum Operations and Architectures
 
